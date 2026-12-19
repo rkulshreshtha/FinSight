@@ -620,3 +620,5 @@ FinSight was architected from Day 1 for multi-platform parity:
 
 This repository is maintained for personal use under the **MIT License**.
 See the [LICENSE](./LICENSE) file for complete terms.
+
+>  **Pausing this work for now, as I found an exact match i.e.  recently Zerodha funded App planned to go live https://fold.money/.**
